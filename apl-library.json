@@ -3,7 +3,7 @@
  "package": "pykml",
  "version": "1.0.0",
  "title": "مكتبة pykml للغة APL",
- "description": "مكتبة pykml للغة APL. كلمات عربية للغة APL تلف حزمة pykml.",
+ "description": "بناء ملفات KML الجغرافية والتحقق منها بأسماء عربية: العناصر والمخطط.",
  "entry": "pykml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
